@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Care Center</title>
+    <link rel="stylesheet" href="cms.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">🏥 Health Care Center</div>
+        <div class="menu">
+            <a href="home.html">Home</a>
+            <a href="appointments.html">Appointments</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="sign up.html">Sign Up</a>
+        </div>
+    </nav>
+    <!-- HOME SECTION -->
+    <section id="home" class="active">
+        <h1>Welcome to Health Care Center</h1>
+        <p>Your Health, Our Priority</p>
+
+        <div class="hero">🩺 Comprehensive Medical Services for You and Your Family</div>
+
+        <h2>Our Services</h2>
+        <div class="grid">
+            <div class="card">General Consultation</div>
+            <div class="card">Emergency Care</div>
+            <div class="card">Laboratory Tests</div>
+            <div class="card">X-Ray & Imaging</div>
+            <div class="card">Surgery</div>
+            <div class="card">Pediatrics</div>
+        </div>
+    </section>
+
+    <!-- appointments SECTION -->
+    <section id="appointments">
+        <h2>Book an Appointment</h2>
+        <input id="pname" placeholder="Patient Name">
+        <input id="page" type="number" placeholder="Patient Age">
+        <input id="pcontact" placeholder="Contact Number">
+        <select id="pdoctor">
+            <option value="" disabled selected>Select Doctor</option>
+            <option value="dr_smith">Dr. Smith - General Physician</option>
+            <option value="dr_jones">Dr. Jones - Pediatrician</option>
+            <option value="dr_brown">Dr. Brown - Cardiologist</option>
+        </select>
+        <input id="pdate" type="date" placeholder="Appointment Date">
+        <button onclick="bookAppointment()">Book Appointment</button>
+    </section>
+
+    <!-- doctors SECTION -->
+    <section id="doctors">
+        <h2>Our Doctors</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Dr. Smith</h3>
+                <p>General Physician</p>
+            </div>
+            <div class="card">
+                <h3>Dr. Jones</h3>
+                <p>Pediatrician</p>
+            </div>
+            <div class="card">
+                <h3>Dr. Brown</h3>
+                <p>Cardiologist</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- about SECTION -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Health Care Center is dedicated to providing top-quality medical services to our community. Our team of experienced doctors and staff are committed to your health and well-being.</p>
+    </section>
+
+    <!-- contact SECTION -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email:</p>
+        <p>Phone: +1 234 567 890</p>
+        <p>Address: 123 Health St, Wellness City, Country</p>
+    </section>
+
+    <!-- login SECTION -->
+    <section id="login">
+        <h2>Login</h2>
+        <input id="lemail" placeholder="Email">
+        <input id="lpass" type="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <p id="lmsg"></p>
+    </section>
+
+    <!-- signup SECTION -->
+    <section id="signup">
+        <h2>Create Account</h2>
+        <input id="sname" placeholder="Full Name">
+        <input id="semail" placeholder="Email">
+        <input id="spass" type="password" placeholder="Password">
+        <input id="scpass" type="password" placeholder="Confirm Password">
+        <button onclick="signup()">Signup</button>
+        <p id="smsg"></p>
+    </section>
+
+</body>
+<script src="cms.js"></script>
+</html>
